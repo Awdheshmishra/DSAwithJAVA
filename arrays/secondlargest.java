@@ -1,5 +1,4 @@
 package DSA.arrays;
-
 public class secondlargest {
     public static void main(String[] args) {
         int[] arr = {540,54,1,2,3,6,23};
@@ -16,7 +15,6 @@ public class secondlargest {
         }
         System.out.println(mx);
         System.out.println(smx);
-
     }
     }
 

@@ -1,8 +1,6 @@
 package Trees;
-
 import java.util.LinkedList;
 import java.util.Queue;
-
 public class Traversal {
     public static void main(String[] args) {
         Node a = new Node(1);
