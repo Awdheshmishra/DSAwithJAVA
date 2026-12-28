@@ -1,7 +1,9 @@
 package Trees;
 import java.util.LinkedList;
 import java.util.Queue;
+import java.util.Scanner;
 public class Traversal {
+    static  int n;
     public static void main(String[] args) {
         Node a = new Node(1);
         Node b = new Node(2);
@@ -27,7 +29,10 @@ public class Traversal {
         System.out.println();
         System.out.print("level order traversal: ");
         levelOrder(a);
-        System.out.println();
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter n");
+        n = sc.nextInt();
+        Nthlevel(a,0);
     }
    /* private static void display(Node root){
         if (root==null) return;//base case
@@ -35,6 +40,13 @@ public class Traversal {
         display(root.left);//left subtree
         display(root.right);//right subtree
     }*/
+    private static void Nthlevel(Node root, int level){
+        if (root==null) return;//base case
+        if (level==n) System.out.print(root.val+" ");
+        System.out.print(root.val+" ");//self
+        Nthlevel(root.left,level+1);//left subtree
+        Nthlevel(root.right,level+1);//right subtree
+    }
     private static void levelOrder(Node root){
         Queue<Node> q = new LinkedList<>();
         if(root!=null) q.add(root);
