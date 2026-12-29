@@ -9,7 +9,6 @@ public class numbersquare {
             for (int j = 1; j <= n; j++) {
                 System.out.print(j);
             }
-
             System.out.println();
         }
     }
